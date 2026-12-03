@@ -1,5 +1,7 @@
 # Data Challenge 07 — Site Productive Capacity Classification
 
+**Author:** Daniyal Hussain · Universidade Federal de Minas Gerais (UFMG) · Forest Mensuration course
+
 Project C531: 9 permanent plots, 43 dominant-height (Hd) measurements, ages 2.6–6.4 years,
 Hd 11.1–26.3 m. Five methods build site-index curves from the same data, one folder each.
 
